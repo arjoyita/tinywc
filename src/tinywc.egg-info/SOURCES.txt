@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/tinywc/__init__.py
+src/tinywc/cli.py
+src/tinywc.egg-info/PKG-INFO
+src/tinywc.egg-info/SOURCES.txt
+src/tinywc.egg-info/dependency_links.txt
+src/tinywc.egg-info/entry_points.txt
+src/tinywc.egg-info/requires.txt
+src/tinywc.egg-info/top_level.txt
+tests/test_cli.py
